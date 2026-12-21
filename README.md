@@ -5,7 +5,7 @@
 <h1 align="center">AgentHub</h1>
 
 <p align="center">
-  Claude Code, Codex, opencode, Grok e Antigravity na mesma conversa, no mesmo projeto.
+  Um agente escreve o código e outro revisa antes de chegar em você.
 </p>
 
 <p align="center">
@@ -14,60 +14,29 @@
 </p>
 
 <p align="center">
-  <img src="docs/prints/grupo.png" alt="Conversa em que o Tech Lead chamou o QA e o Backend; o Backend pede permissão para rodar os testes" width="900">
+  <img src="docs/prints/kanban-card.png" alt="Card do Kanban na terceira volta, com os motivos das devoluções do Revisor e do QA" width="900">
 </p>
 
-Aqui o Tech Lead recebeu o pedido e chamou o QA e o Backend. O Backend mudou o código e quer rodar os testes; o comando
-só roda se você permitir. Cada um pode usar uma CLI diferente.
+Funciona com Claude Code, Codex, opencode, Grok e Antigravity, usando o login que você já tem em cada um.
 
-O AgentHub não vende modelo nem pede chave de API. Ele abre as CLIs instaladas no seu computador, com o seu login.
-
-## Kanban
+## Chame outro agente no meio da conversa
 
 <p align="center">
-  <img src="docs/prints/kanban.png" alt="Quadro com as raias Fazer, Revisão, Testes, Sua aprovação e Feito; três agentes trabalhando e um card esperando aprovação" width="900">
+  <img src="docs/prints/grupo.png" alt="Conversa entre Tech Lead, QA e Backend, com um pedido de permissão para rodar os testes" width="900">
 </p>
 
-Cada raia tem um agente. Por padrão, cada card roda numa worktree separada do git. Quando a revisão ou os testes
-reprovam, o card volta para quem fez, com o motivo:
+## Desenhe a tela antes de programar
 
 <p align="center">
-  <img src="docs/prints/kanban-card.png" alt="Card na terceira volta: o Revisor devolveu por causa da faixa de CEP, o QA por causa do recibo, e o Backend está corrigindo" width="900">
+  <img src="docs/prints/design.png" alt="Três telas de checkout ligadas por setas no canvas, com o chat do agente Design ao lado" width="900">
 </p>
 
-Este está na terceira volta. O Revisor achou um CEP da Bahia na faixa do Sudeste, e o QA viu que o recibo ainda cobrava
-frete.
+## No mesmo app
 
-## Diff, commit e PR
-
-<p align="center">
-  <img src="docs/prints/mudancas.png" alt="Diff de src/checkout/frete.ts com a regra de frete grátis" width="900">
-</p>
-
-## Design
-
-<p align="center">
-  <img src="docs/prints/design.png" alt="Canvas com três telas de checkout, Carrinho, Entrega e Pix, ligadas por setas, e o chat com o agente Design ao lado" width="900">
-</p>
-
-As telas são HTML e CSS. O agente desenha, você arrasta os blocos e edita. As setas viram um protótipo clicável.
-
-## Rotinas
-
-<p align="center">
-  <img src="docs/prints/rotina.png" alt="Rotina Revisão de PR, com um caminho para PR aprovado e outro para PR reprovado" width="900">
-</p>
-
-Esta roda a cada PR: o Revisor lê, deixa um rascunho de comentário e, se aprovou, a rotina pergunta se pode fazer o
-merge. Também dá para disparar por horário, falha de CI no GitHub, comando ou webhook.
-
-## Também tem
-
-- Browser por projeto, que os agentes usam para testar páginas
-- Gasto de tokens por agente, time e modelo, com orçamento mensal
-- Limites do Claude, do Codex e do Antigravity sempre à vista
-- Conectores para GitHub, Jira, Linear, Sentry e outros, com as credenciais no keychain do sistema
-- Agentes e skills prontos para instalar
+- Diff, commit e PR
+- Rotinas que rodam por horário ou quando abre um PR
+- Browser que os agentes usam para testar páginas
+- Gasto de tokens por agente e limites do Claude, do Codex e do Antigravity
 
 ## Instalar
 
